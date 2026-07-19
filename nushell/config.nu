@@ -1,11 +1,21 @@
 $env.config = {
   show_banner: false
   buffer_editor: "hx"
+  shell_integration: {
+    osc133: false
+  }
 }
+# remove time display
+$env.PROMPT_COMMAND_RIGHT = ""
 
 #traversal
 
+alias x = exit
 alias home = cd ~
+alias hub = cd ~\Hub\
+alias config = cd ~\Hub\Config\
+alias dotfiles = cd ~\Hub\Config\dotfiles\
+alias projects = cd ~\Hub\Projects\
 alias desktop = cd ~\Desktop\
 alias desk = cd ~\Desktop\
 alias downloads = cd ~\Downloads\

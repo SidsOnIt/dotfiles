@@ -1,0 +1,26 @@
+[default]
+depends = []
+
+#MAIN MAPPINGS
+[default.files]
+broot = '~\AppData\Roaming\dystroy\broot'
+helix = '~\AppData\Roaming\helix'
+nushell = '~\AppData\Roaming\nushell'
+'wezterm\wezterm.lua' = '~\.wezterm.lua'
+zed = '~\AppData\Roaming\Zed'
+
+#USER VARIABLES
+[default.variables]
+#personal details
+name = 'SidsOnIt'
+
+#colors
+rip_green = '009fce'
+
+#attributes
+border_radius = '5'
+font_size = '10'
+font = 'FiraCode-Retina'
+
+[settings]
+default_target_type = "automatic"

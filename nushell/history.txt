@@ -3,3 +3,153 @@ config nu
 $nu.config-path
 echo $env:WEZTERM_CONFIG_FILE
 echo $env:WEZTERM_CONFIG_DIR
+desk
+ftree
+cd ~
+ls
+cd Hub
+ls
+cd Config
+cd dotfiles
+ls
+cd zed
+ls
+cd themes
+ls
+cd ..
+ls
+hx settings.json
+..
+dotter deploy
+cd Zed
+ls
+hx settings.json
+cd ..
+dotter deploy
+cd Hub/Config
+ls
+cd gotfiles
+cd dotfiles
+ls
+bat .gitignore
+ls
+cd wezterm
+ls
+hx wezterm.lua
+..
+dotter deploy
+ls
+fastfetch
+cd Hub/Config/
+ls
+cd win-desktop
+ls
+hx get-pkgs.psm1
+hx getpkgs.psm1
+hx get_pkgs.psm1
+git add .
+git commit -m "added fastfetch"
+git push
+scoop install fastfetch
+fastfetch
+ftree
+dtree
+ftree
+dtree
+..
+dtree
+ftree
+broot
+ls
+cd Hub/Config
+ls
+cd dotfiles
+ls
+cd wezterm
+ls
+hx wezterm.lua
+..
+dotter deploy
+ls
+cd Hub
+ls
+cd dotfiles
+cd Config/dotfiles
+cd wezterm
+hx wezterm.lua
+..
+dotter deploy
+ls
+ls
+desk
+config nu
+dotfiles
+ls
+home
+hub
+config
+projects
+desk
+hx
+config
+config
+exit
+exit
+ls
+cd dotfiles
+cd wezterm
+ls
+hx wezterm.lua
+dotfiles
+dotter deploy
+dotfiles
+cd wezterm
+hx wezterm.lua
+..
+dotter deploy
+config
+cd wezterm
+cd dotfiles
+cd wezterm
+hx wezterm.lua
+..
+dotter deploy
+x
+config nu
+x
+dotfiles
+cd wezterm
+hx wezterm.lua
+..
+dotter deploy
+dotflies
+dotfiles
+ls
+cd nushell
+ls
+hx env.nu
+ls
+hx config.nu
+..
+dotter deploy
+ls
+config nu
+dotfiles
+cd wezterm
+hx config.nu
+hx wezterm.lua
+dotfiles
+dotter deploy
+ls
+dotfiles
+cd wezterm
+hx wezterm.lua
+..
+dotter deploy
+dotfiles
+cd wezterm
+hx wezterm.lua
+..
+dotter deploy
+ls
+dotfiles
