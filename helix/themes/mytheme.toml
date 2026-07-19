@@ -1,0 +1,12 @@
+inherits = "ao" # Or your base theme
+
+"ui.background" = {}
+"ui.gutter" = {}
+"ui.linenr" = { fg = "gray" } # Optional: set number color if they disappear
+"ui.linenr.selected" = { fg = "red", modifiers = ["bold"] }
+
+"ui.statusline" = { bg = "none" }
+"ui.statusline.inactive" = { bg = "none" }
+
+"ui.selection" = { underline = { color = "#7060eb", style = "line" } }
+"ui.selection.primary" = { underline = { color = "#7060eb", style = "line" } }

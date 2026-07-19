@@ -1,0 +1,85 @@
+{
+  "format_on_save": "off",
+  "auto_update": true,
+  "cli_default_open_behavior": "existing_window",
+  "project_panel": {
+    "dock": "left",
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "agent": {
+    "sidebar_side": "right",
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Halcyon",
+  },
+  "icon_theme": {
+    "mode": "light",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)",
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "terminal": {
+    "shell": {
+      "program": "C:\\Program Files\\Git\\bin\\bash.exe",
+    },
+  },
+  "gutter": {
+    "line_numbers": false,
+    "folds": false,
+    "runnables": false,
+    "breakpoints": false,
+  },
+  "git": {
+    "git_gutter": "hide",
+  },
+  "editor": {
+    "scrollbar": {
+      "show": "never",
+    },
+    "inlay_hints": {
+      "enabled": true,
+    },
+  },
+  "ssh_connections": [
+    {
+      "host": "10.1.0.250",
+      "username": "sid",
+      "projects": [
+        {
+          "paths": ["/home/sid/code"],
+        },
+      ],
+    },
+  ],
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "check": {
+          "command": "clippy",
+        },
+        "procMacro": {
+          "enable": true,
+        },
+        "cargo": {
+          "buildScripts": {
+            "enable": true,
+          },
+        },
+      },
+    },
+  },
+}

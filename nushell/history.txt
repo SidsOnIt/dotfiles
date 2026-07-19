@@ -1,0 +1,5 @@
+broot
+config nu
+$nu.config-path
+echo $env:WEZTERM_CONFIG_FILE
+echo $env:WEZTERM_CONFIG_DIR
