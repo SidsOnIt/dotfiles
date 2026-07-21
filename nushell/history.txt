@@ -153,3 +153,30 @@ hx wezterm.lua
 dotter deploy
 ls
 dotfiles
+git add .
+git commit -m "setup wezterm split hotkeys"
+git push
+ls
+dioxus --update
+projects
+cd code
+ls
+cd rust
+ls
+cd plt-ui-core
+zed .
+projects
+ls
+cd code
+ls
+cd rust
+ls
+cd plt-ui-core
+zed .
+projects
+cd code
+ls
+cd rust
+ls
+wpd
+pwd
