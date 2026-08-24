@@ -180,3 +180,251 @@ cd rust
 ls
 wpd
 pwd
+codeflutter
+coderust
+ls
+cd plt-ui-core
+zed .
+coderust
+cd plt-ui-core
+zed .
+coderust
+cd plt-ui-core
+zed .
+winget --search "youtube music"
+winget --search "youtube"
+winget search "youtube"
+ip a
+ifconfig /all | findstr ipv
+ipconfig /all | findstr ipv
+ipconfig /all | findstr ip
+ipconfig /all | findstr 4\
+ipconfig /all | findstr 4
+netsh interface portproxy add v4tov4 listenaddress=YOUR_PC_IP listenport=8080 connectaddress=127.0.0.1 connectport=8080
+sudo netsh interface portproxy add v4tov4 listenaddress=YOUR_PC_IP listenport=8080 connectaddress=127.0.0.1 connectport=8080
+sudo New-NetFirewallRule -DisplayName "Dioxus Dev Server" -Direction Inbound -Protocol TCP -LocalPort 8080 -Action Allow
+New-NetFirewallRule -DisplayName "Dioxus Dev Server" -Direction Inbound -Protocol TCP -LocalPort 8080 -Action Allow
+ls
+touch demo.rs
+hx demo.rs
+rustc test.rs
+rustc demo.rs
+hx demo.rs
+rustc demo.rs
+hx demo.rs
+rustc demo.rs
+hx demo.rs
+rustc demo.rs
+hx demo.rs
+rustc demo.rs
+./demo
+hx demo.rs
+./demo
+rustc demo.rs
+./demo
+rust
+code
+ls
+cd Projects
+ls
+cd Code
+ls
+cd Rust
+ls\
+ls
+gh repo clone SidsOnIt/tails
+ls
+cd tails
+ls
+cargo init
+ls
+git add .
+git commit -m "scaffolding: cargo init"
+git push
+zed .
+x
+x
+x
+ls
+code
+config nu
+x
+x
+coderust
+ls
+cd plt-ui-core
+tree
+dtree
+dtree 1
+dtree 2
+dtree 3
+ftree
+dtree
+ftree
+ftree 5
+nav
+config
+ls
+dotfiles
+ls
+cd wezterm
+ls
+wezterm.lua
+hx
+cd ..
+cd broot
+ls
+cd config
+ls
+conf.hjson
+cd skins
+ls
+x
+ls
+..
+nav
+coderust
+dotfiles
+ls
+cd broot
+ls
+cd config
+ls
+cd skins
+ls
+cd ..
+ls
+cd launcher
+ls
+cd ..
+ls
+broot
+hx conf.hjson
+ls
+cd skins
+ls
+..
+ls
+nav
+hx conf.hjson
+cd skins
+ls
+..
+ls
+nav
+hx dar-orange.hjson
+nav
+hx conf.hjson
+hx dark-orange.hjson
+dotfiles
+ls
+cd wezterm
+ls
+dotfiles
+ls
+cd wezterm
+ls
+hx wezterm.lua
+dotfiles
+ls
+cd wezterm
+ls
+dotfiles
+cd wezterm
+dotfiles
+cd wezterm
+l
+ls
+hz wezterm.lua
+dotfiles
+cd wezterm
+ls
+dotfile
+dotfiles
+ls
+cd wezterm
+dotfiles
+ls
+wezterm
+cd wezterm
+dotfiles\
+dotfiles
+cd wezterm
+hz wezterm.lua
+hx wezterm.lua
+dotfiles\
+dotfiles
+ls
+max
+cd wezterm
+ls
+cd wezterm.lua
+dotfiles
+cd wezter
+cd wezterm
+hx wezterm.lua
+dotfiles
+cd wezterm
+dotfiles
+cd wezterm
+ls
+hx wezterm.lua
+dotfiles
+ls
+cd wezterm
+ls
+cd wezterm.lua
+ls
+hx wezterm.lua
+ls
+cd config
+dotiles
+dotfiles
+cd wezterm.lua
+cd wezterm
+hx wezterm.lua
+dotfiles
+cd wezterm
+ls
+dotfiles
+cd wezterm
+hx wezterm.lua
+dotfiles
+cd wezterm
+ls
+cd wezterm.lua
+hx wezterm.lua
+dotfiles
+cd wezterm
+dotfiles
+cd wezterm
+ls
+cd config
+ls
+dotfiles
+cd wezterm
+dotfiles
+cd wezterm
+ls
+hx wezterm.lua
+dotfiles
+cd wezterm
+ls
+hx wezterm.lua
+dotfiles
+cd wezterm
+ls
+hx wezterm.lua
+dotfiles
+cd wezterm
+ls
+hx wezterm.lua
+..
+cd Hub
+ls
+'chart types'.png
+chart types.png
+"chart types".png
+bat syntax.txt
+dotfiles
+ls

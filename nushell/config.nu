@@ -11,6 +11,7 @@ $env.PROMPT_COMMAND_RIGHT = ""
 #traversal
 
 alias x = exit
+
 alias home = cd ~
 alias hub = cd ~\Hub\
 alias config = cd ~\Hub\Config\
@@ -25,7 +26,16 @@ alias down = cd ~\Downloads\
 alias users = cd C:\Users\
 alias c = cd C:\
 
-alias ftree = eza --tree
-alias dtree = eza --tree --only-dirs
-
 alias nav = broot
+alias refresh = exec nu
+
+
+def dtree [depth: int = 2] {
+    eza --tree --only-dirs --level $depth
+}
+
+def ftree [depth: int = 2] {
+    eza --tree --level $depth
+}
+
+
